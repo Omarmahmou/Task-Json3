@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css"
+    />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <h2 id="formTitle">Add User</h2>
+
+    <form id="userForm">
+      <input type="hidden" id="userId" />
+
+      <input type="text" id="name" placeholder="Name" required minlength="3" />
+      <input type="email" id="email" placeholder="Email" required />
+      <span id="emailError"></span>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <hr />
+
+    <h2>Users</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="usersTable"></tbody>
+    </table>
+
+    <!-- Delete Dialog -->
+    <div id="deleteDialog" title="Confirm Delete" style="display: none">
+      <p>Are you sure you want to delete this user?</p>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
